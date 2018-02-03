@@ -17,11 +17,14 @@ Modify .bashrc to add SDK path：
 
  
 `# source /etc/profile`
+
 `# echo $VOXEL_SDK_PATH `
 
 ## SET USB Driver
 (For Ubuntu only)
+
 `cp /third_party./udev/rules.d/72-DepthEyeH1CDK.rules /etc/udev/rules.d/`
+
 `chmod a+x /etc/udev/rules.d/72-DepthEyeH1CDK.rules`
 
 ## Make
