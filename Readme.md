@@ -40,14 +40,14 @@ To install vim and cmake, please run
 
 `sudo apt-get install cmake vim `
 
-Please run `# uname -a` to check ubuntu's version first
+Please run `# uname -a` to check system platform version first
 
 |Plateform | SDK Path |
 |- | :-: | 
 |Ubuntu 14.04 |/third_party/voxelsdk_ubuntu_3.13|
 |Ubuntu 16.04 | /third_party/voxelsdk_ubuntu_4.13|
 |MacOs | /third_party/voxelsdk_osx|
- `# vim ~/.bashrc`
+
 
 Modify .bashrc to set environment variables：
 
@@ -58,6 +58,9 @@ add below source code to the end of bashrc file：
 export VOXEL_SDK_PATH="your_directory/third_party/voxelsdk_ubuntu_3.13"
 export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
 ```
+
+PS：Please remember to replace voxelsdk_ubuntu_3.13 with your system platform
+
 We need to make above changes come into effect：
  
 `# source ~/.bashrc`
