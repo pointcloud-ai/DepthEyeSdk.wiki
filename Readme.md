@@ -81,6 +81,8 @@ sudo udevadm control --reload
 
 ### 3) Make
 
+In the root directory of SDK, run below commands one by one：
+
 ```
 $ mkdir build
 
