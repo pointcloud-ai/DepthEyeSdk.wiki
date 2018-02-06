@@ -26,6 +26,8 @@ Feature:
 * [Windows Voxel Viewer]( http://statics3.seeedstudio.com/assets/file/bazaar/product/Windows_Viewer.rar)
 * [Viewer Quick Start Guide]( http://www.ti.com.cn/cn/lit/ug/sbou157/sbou157.pdf)
 
+![Voxel Viewer Snapshot](https://raw.githubusercontent.com/pointcloud-ai/DepthEyeSdk/master/third_party/images/VoxelViewerSnapshot.jp2)
+
 
 ## Getting started
 
@@ -52,9 +54,10 @@ Modify .bashrc to set environment variables：
 `# vim ~/.bashrc`
 
 add below source code to the end of bashrc file：
-
-`export VOXEL_SDK_PATH="your_directory/third_party/voxelsdk_ubuntu_3.13"`
-`export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH`
+```
+export VOXEL_SDK_PATH="your_directory/third_party/voxelsdk_ubuntu_3.13"
+export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
+```
 We need to make above changes come into effect：
  
 `# source ~/.bashrc`
@@ -65,22 +68,25 @@ Finally, echo the constant to verify ：
 
 ### 2) SET USB Driver
 (For Ubuntu only)
+```
+sudo cp ./third_party/udev/rules.d/72-DepthEyeH1CDK.rules /etc/udev/rules.d/
 
-`sudo cp ./third_party/udev/rules.d/72-DepthEyeH1CDK.rules /etc/udev/rules.d/`
+sudo chmod a+x /etc/udev/rules.d/72-DepthEyeH1CDK.rules
 
-`sudo chmod a+x /etc/udev/rules.d/72-DepthEyeH1CDK.rules`
-
-`sudo udevadm control --reload`
+sudo udevadm control --reload
+```
 
 ### 3) Make
 
-`$ mkdir build    `
+```
+$ mkdir build
 
-`$ cd build/   `
+$ cd build/ 
 
-`$ cmake ..`
+$ cmake ..
 
-`$ make `
+$ make 
+```
 
 You can get message as below : 
 
@@ -92,7 +98,7 @@ Plug the module and run it:
 
 You can see the result!
 
-
+![H1AsciiSample's result](https://raw.githubusercontent.com/pointcloud-ai/DepthEyeSdk/master/third_party/images/ascii_depth_data.jpeg)
 
 ## Common problem
 
