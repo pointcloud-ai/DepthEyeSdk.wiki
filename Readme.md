@@ -31,16 +31,16 @@ Feature:
 
 ## Getting started
 
-Learn more to use DepthEyeSdk at our [wiki](https://github.com/pointcloud-ai/DepthEyeSdk/wiki)
+Learn more to use DepthEyeSdk at our [wiki](https://github.com/pointcloud-ai/DepthEyeSdk/wiki).
 
 
 ### 1) SET VOXEL_SDK_PATH
 
-To install vim and cmake, please run
+To install vim and cmake, please run:
 
 `sudo apt-get install cmake vim `
 
-Please run `# uname -a` to check system platform version first
+Please run `# uname -a` to check system platform version first.
 
 |Plateform | SDK Path |
 |- | :-: | 
@@ -59,7 +59,7 @@ export VOXEL_SDK_PATH="your_directory/third_party/voxelsdk_ubuntu_3.13"
 export PATH=$VOXEL_SDK_PATH/lib:$VOXEL_SDK_PATH/bin:$PATH
 ```
 
-PS：Please remember to replace voxelsdk_ubuntu_3.13 with your system platform
+PS：Please remember to replace voxelsdk_ubuntu_3.13 with your system platform.
 
 We need to make above changes come into effect：
  
