@@ -1,25 +1,6 @@
 # DepthEyeSdk
 
 
-## Purpose
-DepthEyeSdk is a sdk that provides interfaces for Depth Eye.
-
-The Depth Eye is the cost-effective TOF base depth camera. It use TI opt8320 sensor and pass all depth data including pointcloud via USB cable.
-
-Feature:
-* Amazing tiny size
-* USB 2.0 interface
-* Provide Pointcloud  and RAW depth data 
-* FOV（D* H*V ） ：90 * 75 * 59
-* 2 850nm band infrared LED
-* F/NO. is 1.09 
-* TI OPT8320 sensor
-* Resolution is 80*60
-
-## Sample
-[Sample](https://github.com/pointcloud-ai/DepthEyeSdk/tree/master/test)
-
-
 ## Viewer 
 
 * [Simple viewer on Ubuntu](https://github.com/pointcloud-ai/DepthEyeSdk/tree/master/tools)
@@ -30,9 +11,6 @@ Feature:
 
 
 ## Getting started
-
-Learn more to use DepthEyeSdk at our [wiki](https://github.com/pointcloud-ai/DepthEyeSdk/wiki).
-
 
 ### 1) SET VOXEL_SDK_PATH
 
@@ -105,8 +83,22 @@ You can see the result!
 
 ![H1AsciiSample's result](https://raw.githubusercontent.com/pointcloud-ai/DepthEyeSdk/master/third_party/images/ascii_depth_data.jpeg)
 
+
+## Reference
+* [Comparison of depth information obtaining solution](https://github.com/pointcloud-ai/DepthEyeSdk/wiki/Comparison-of-depth-information-obtaining-solution)
+
+## Advance
+PS: You may need to register account on TI.com to view below articles:
+* [3D Time of Flight system offset calibration](https://training.ti.com/3d-time-flight-system-offset-calibration?)
+
+* [3D time-of-flight image filtering](https://training.ti.com/3d-time-flight-image-filtering)
+
+* [Application deep dive: Gesture control](https://training.ti.com/session-18-application-deep-dive-gesture-control)
+
 ## Common problem
 
 ### Lack of power supply
 
 Need to add usb hub. Then insert the double head USB cable together on the USB hub.
+
+
