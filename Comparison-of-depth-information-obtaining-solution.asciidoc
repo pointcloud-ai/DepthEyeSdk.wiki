@@ -1,0 +1,30 @@
+## Single line laser radar
+A single point laser, with a disk structure that rotates 360 degrees. 
+The disadvantage is that only flat data, no point cloud data and the price is also expensive.
+## Multiple line laser radar
+The distribution of multiple laser transmitters in the vertical direction and the formation of multiple wire beams through the rotation of the motor.At present, it is mainly used in the field of pilotless driving.
+## Solid state radar
+At present, the vehicle borne lidar on the market is basically mechanical. Its typical feature is rotating with mechanical components, such as the famous Velodyne HDL 64. Of course, there is also a hybrid solid-state laser radar, that is, it does not turn outside, but there are still kinds of laser launchers that rotate.
+
+And the mechanical design directly constitutes a few shortcomings of the present laser radar:
+1. the optical path adjustment and assembly are complex, the production cycle is long, and the cost is high.
+
+2. The reliability of the mechanical rotating parts under the driving environment is not high, and it is difficult to meet the stringent requirements of the car rules.
+
+In order to greatly reduce the cost of laser radar, also in order to reduce the activities of components to improve the reliability, satisfy the regulatory requirements, the development direction of the laser radar justifies from mechanical laser radar to solid-state laser radar, the realization path is the optical design manual assembly of the need to reform the existing, and reduce or cancel moving parts.
+
+As a result, the solid state laser radar has roughly formed three technical routes: MEMS, OPA and Flash. Both MEMS and OPA are scanned, while Flash is non scanning.
+
+The solid-state radar is still in the process of multi route development, and it's a hot runway for the start-up company.
+
+## Structured light
+
+The resolution of deep image can be made high, but it is easily affected by light, and the outdoor environment can not be used basically.
+
+## Dual Camera
+
+Deep information relies on pure software algorithm. It is concluded that the algorithm is highly complex and difficult. Processing chips need high computing performance. At the same time, it also inherits the disadvantages of ordinary RGB cameras. It is not applicable in dim environment and under distinct features.
+
+## TOF
+
+The anti-jamming performance is good, the angle of view is wider, and the resolution of the depth image is low, and it is not suitable for high precision occasions. Less affected by the environment.
