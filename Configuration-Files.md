@@ -12,7 +12,7 @@ All configuration files are with an extension of ".conf". The format of a config
 # Main Configuration File
 
 
-This consists of top level information for starting up a board such as DML file name, firmware file name (if any), etc. The name of this file is expected to exactly match the name assigned by the C++ class which handles this board. For instance, TintinCDK board has "TintinCDKCamera" as the assigned name in its C++ class, and its main configuration file is named as "TintinCDKCamera.conf". We provide a typical configuration here for reference.
+This consists of top level information for starting up a board such as DML file name, firmware file name (if any), etc. The name of this file is expected to exactly match the name assigned by the C++ class which handles this board. For instance, DepthEyeH1CDK board has "DepthEyeH1CDKCamera" as the assigned name in its C++ class, and its main configuration file is named as "DepthEyeH1CDKCamera.conf". We provide a typical configuration here for reference.
 
 ## DepthEyeH1CDKCamera.conf
 
@@ -44,7 +44,8 @@ The 'observed_params' section is primarily for the benefit for voxel-viewer, whi
 # Camera Profile Configuration File
 A camera profile defines various calibrations and parameter values to be used for running a depth camera. This is a handy of choosing various modes of operation for a depth camera. For instance, a camera profile could be defined for short range of operation of a depth camera, while another one for long range. Similarly, indoor or outdoor, etc.
 
-A camera profile is active and usable only when its file name is given in 'camera_profiles' key of 'core' section in the main configuration file.
+`A camera profile is active and usable only when its file name is given in 'camera_profiles' key of 'core' section in the main configuration file.`
+
 The format of this flexible to support variety of possible profiles. A typical configuration is presented below.
 
 ## DepthEyeH1CDKCameraH1ForSeed.conf
