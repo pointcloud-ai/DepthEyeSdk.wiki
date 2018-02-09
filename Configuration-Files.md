@@ -9,6 +9,13 @@ All configuration files are with an extension of ".conf". The format of a config
 * Comments begin with '#' and not ';'
 * Double-quoted values are not supported. However, spaces in values are supported without double quotes.
 
+The conf file directory varies according to the system platform:
+```
+third_party/voxelsdk_ubuntu_3.13/share/voxel-0.6.7/conf/
+third_party/voxelsdk_ubuntu_4.13/share/voxel-0.6.7/conf/
+third_party/voxelsdk_osx/share/voxel-0.6.7/conf/
+```
+
 # Main Configuration File
 
 
