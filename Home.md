@@ -1,5 +1,6 @@
 # DepthEyeSdk
 
+Please send mail to sdk@pointcloud.ai for any issue. We will reply you asap.
 
 ## Viewer 
 
