@@ -96,9 +96,17 @@ PS: You may need to register account on TI.com to view below articles:
 
 * [Application deep dive: Gesture control](https://training.ti.com/session-18-application-deep-dive-gesture-control)
 
+
+##Modify Hardware  
+
+
+You can modify some of the hardware according to the information we provide to meet your needs
+
+[Hardware modification Guide](https://github.com/pointcloud-ai/DepthEyeSdk/wiki/Hardware-modification-Guide).
+
+
 ## Common problem
 
 ### Lack of power supply
 
 Need to add usb hub. Then insert the double head USB cable together on the USB hub.
-
