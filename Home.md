@@ -97,7 +97,7 @@ PS: You may need to register account on TI.com to view below articles:
 * [Application deep dive: Gesture control](https://training.ti.com/session-18-application-deep-dive-gesture-control)
 
 
-##Modify Hardware  
+## Modify Hardware  
 
 
 You can modify some of the hardware according to the information we provide to meet your needs
