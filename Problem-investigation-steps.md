@@ -8,7 +8,7 @@
 1. You can connect camera from File Menu Drop-Down Box .First [Disconnect Depth Camera] and then  click [Connect Depth Camera] if the device detect pop windows had missed.
 1.  Get log file (c:\Users\email\.Voxel\logs\log.txt) 
 1. Take a snapshot of the Voxel Viewer 
-1. Send mail to us with log file 、screen snapshot and the check point result.
+1. Send mail to us [sdk@pointcloud.ai] with log file 、screen snapshot and the check point result.
 
 ## Log Level setting
 set Default Log Level to "Debug"
