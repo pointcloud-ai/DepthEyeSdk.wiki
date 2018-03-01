@@ -4,7 +4,7 @@ Please send mail to sdk@pointcloud.ai for any issue. We will reply you asap.
 
 ## Viewer 
 
-* [Windows Voxel Viewer]( http://statics3.seeedstudio.com/assets/file/bazaar/product/Windows_Viewer.rar) 【[Window version Voxel Viewer config setting]( 
+* [Windows Voxel Viewer]( http://statics3.seeedstudio.com/assets/file/bazaar/product/Windows_Viewer.rar) 【[Must do action : Window version Voxel Viewer config setting]( 
 https://github.com/pointcloud-ai/DepthEyeSdk/wiki/Window-version-Voxel-Viewer-config-setting)】
 
 * [Viewer Quick Start Guide]( http://www.ti.com.cn/cn/lit/ug/sbou157/sbou157.pdf)
