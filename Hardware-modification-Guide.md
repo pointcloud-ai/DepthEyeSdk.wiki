@@ -27,6 +27,7 @@ Some of the current limiting switch is adjustable, and it is tuned by extra resi
 |:------|:------|
 | FOV-D | 90°   |
 | FOV-H | 75°   |
-| FOV-V | 60°   |
+| FOV-V | 60°   |  
+
 please note that whether the angle of lens is matched.
 #### 4. After modification of hardware, the distance of detection in depth image could be incorrect. The main reason may be the calibration parameters are not suitable for new hardware settings, please contact us if you have above issues.
