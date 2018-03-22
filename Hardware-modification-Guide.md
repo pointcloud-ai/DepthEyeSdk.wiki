@@ -20,14 +20,13 @@ This type of LED generates 850nm Infrared light, it is capable of capturing imag
 ##### R1: Reserved.
 Some of the current limiting switch is adjustable, and it is tuned by extra resistance to reach satisfied current. For example, SY6280, which is tuned by extra resistance to adjust the value of current.  
 ### 4.Attention
-#### 1. If you are happy with closer range of object detection, you only need to replace the U1 with smaller current limitation IC, such as TPS2041C which the current limit is 0.5A. Therefore, the camera module can be driven by USB2.0 from most computers on market. The range of detection is approximately 50 cm at this configuration.
-#### 2. It is also possible to get larger range of detection on condition that U1, LED1 and LED2 is replaced. Note that changing more powerful light source could lead to stability issues of power supply, customer need to take care of this scenario.
-#### 3. The specification of camera lens is listed as followed:
-|       |       |
-|:------|:------|
-| FOV-D | 90°   |
-| FOV-H | 75°   |
-| FOV-V | 60°   |  
-
+*  If you are happy with closer range of object detection, you only need to replace the U1 with smaller current limitation IC, such as TPS2041C which the current limit is 0.5A. Therefore, the camera module can be driven by USB2.0 from most computers on market. The range of detection is approximately 50 cm at this configuration.
+*  It is also possible to get larger range of detection on condition that U1, LED1 and LED2 is replaced. Note that changing more powerful light source could lead to stability issues of power supply, customer need to take care of this scenario.
+* |       |       |
+  |:------|:------|
+  | FOV-D | 90°   |
+  | FOV-H | 75°   |
+  | FOV-V | 60°   |  
+The specification of camera lens is listed above. 
 please note that whether the angle of lens is matched.
-#### 4. After modification of hardware, the distance of detection in depth image could be incorrect. The main reason may be the calibration parameters are not suitable for new hardware settings, please contact us if you have above issues.
+*  After modification of hardware, the distance of detection in depth image could be incorrect. The main reason may be the calibration parameters are not suitable for new hardware settings, please contact us if you have above issues.
