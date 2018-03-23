@@ -20,6 +20,9 @@ depthEyeSys.setMode(PointCloud::PRICISTION);
 // for 30fps  shor range option
 depthEyeSys.setMode(PointCloud::STANDARD);
 ```
+* Illustrations about FlyingPixel filter  
+The main target is to reduce the unstable pixel at the depth frame. The parameters in this function ranges from 0 to 10000.  
+It applies an morphological operations masks on image, and reduce the unstable pixels around the edges of objects.
 #### Register data callback:(Required)
 The following function require a callback instance which you might write your own callback code.
 ``` C++
