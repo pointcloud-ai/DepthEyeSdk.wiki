@@ -7,10 +7,10 @@
 DepthEyes-H1 is a TOF 3D camera module based on TI OPT8320 chip. It can get real-time depth image streaming by our SDK provided in this github.  
 The performance of this camera module may be not satisfied the requirement of some customers, we offer this document for instructions of ''how-to'' making modification on this module in hardware level.
 ### 2.Hardware explanation
-As for customers, the light source board is the only replacement part of module. Detail schematic drawing of the circuit board can be seen at this [PDF](https://github.com/pointcloud-ai/DepthEyeSdk).  
-[图片1,模组外观]  
+As for customers, the light source board is the only replacement part of module. Detail schematic drawing of the circuit board can be seen at this [PDF](https://github.com/pointcloud-ai/DepthEyeSdk/blob/master/wiki_image/deptheyes-h1-led-sch.pdf).  
+![ModuleOverview](https://github.com/pointcloud-ai/DepthEyeSdk/blob/master/wiki_image/ModuleOverview.png)   
 If needed, you can disassemble the Illum-v1.2 light source board, and make some modification on it.  
-[图片2,光源板]
+![ModuleLightSource](https://github.com/pointcloud-ai/DepthEyeSdk/blob/master/wiki_image/ModuleLightSource.png)
 ### 3.Instructions of modifications
 Customer may replace the circuit elements described in [Picture2]. Each of them is designed for the following reasons:   
 ##### U1: Current limiting switch
@@ -30,3 +30,6 @@ Some of the current limiting switch is adjustable, and it is tuned by extra resi
 The specification of camera lens is listed above. 
 please note that whether the angle of lens is matched.
 *  After modification of hardware, the distance of detection in depth image could be incorrect. The main reason may be the calibration parameters are not suitable for new hardware settings, please contact us if you have above issues.
+### 5.Appendix
+##### Appendix 1
+![OptionalIC](https://github.com/pointcloud-ai/DepthEyeSdk/blob/master/wiki_image/%20OptionalCurrentIC.png)
