@@ -4,6 +4,14 @@ This guide is writing based on H1AsciiSample.cpp in this repository.
 ``` C++
 Voxel::logger.setDefaultLogLevel(LOG_ERROR);
 ```
+There are four log level can be chosen:  
+``` C++
+LOG_CRITICAL,  
+LOG_ERROR,  
+LOG_WARNING,  
+LOG_INFO,  
+LOG_DEBUG
+```
 #### Connect Depth Camera:(Required)
 ``` C++
 depthEyeSys.connect();
