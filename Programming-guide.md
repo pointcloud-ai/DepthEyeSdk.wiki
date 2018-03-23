@@ -53,9 +53,9 @@ Following is descriptions about 4 types of data in callback function:
 * **phase**  
 The computed phase for each pixel is proportional to the distance of the corresponding object in the scene. For a phase varying from 0 π to 2 π, the distance varies from 0 to R .At this configuration, the phase of 2 π is typically represented by a full 12-bit code, and R = 4. Which means that phase value varies from 0 to 4096, and the distance(meters) is ![equations](https://github.com/pointcloud-ai/DepthEyeSdk/blob/master/wiki_image/CodeCogsEqn-2.png)
 * **amplitude**  
-Amplitude data represents the amplitude of the received signal at each pixel. If the amplitude is higher, signal amplitude is higher and thus the phase SNR is higher.
+Amplitude data represents the signal received from active light source, which means the amplitude of the received signal at each pixel. If the amplitude is higher, signal amplitude is higher and thus the phase SNR is higher.
 * **ambient**  
-Ambient data are an indicator of the non-modulating component of voltage on the pixels. Ambient data are the sum of the ambient light, pixel offsets, and the non-demodulated component of the ToF illumination. The output ambient data values decrease with increase in voltage. Therefore, near-zero values indicate pixel saturation.
+Ambient data are the ambient light from the environment, which means an indicator of the non-modulating component of voltage on the pixels. Ambient data are the sum of the ambient light, pixel offsets, and the non-demodulated component of the ToF illumination. The output ambient data values decrease with increase in voltage. Therefore, near-zero values indicate pixel saturation.
 * **flags**  
 Flags[3:0] indicate important pixel data reliability parameters. The flags are described as followed:   
 
