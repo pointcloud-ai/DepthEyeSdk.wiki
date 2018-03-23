@@ -1,4 +1,5 @@
 ## Getting start
+This guide is writing based on H1AsciiSample.cpp in this repository.
 #### Setting Log level:(Required)
 ``` C++
 Voxel::logger.setDefaultLogLevel(LOG_ERROR);
